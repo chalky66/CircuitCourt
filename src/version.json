@@ -1,0 +1,11 @@
+{
+  "version": "0.0.558",
+  "buildDate": "2026-12-03T10:09:27.038Z",
+  "buildTimestamp": 1796292567038,
+  "buildId": "0.0.558-1796292567038",
+  "buildEnvironment": "integration",
+  "gitCommit": "a5ff44b9960f91062b317ec5b87c8cb6ce76f1bf",
+  "gitCommitShort": "a5ff44b",
+  "gitDirty": false,
+  "provenance": "git"
+}
